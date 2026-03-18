@@ -1,59 +1,56 @@
-# AplicatieUI
+# ByteMe Recipe Application
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.5.
+## Overview
 
-## Development server
+ByteMe is a full-stack web application that allows users to explore and manage food recipes based on different countries. The application includes a complete authentication system and enables users to save their favorite recipes.
 
-To start a local development server, run:
+The project demonstrates modern web development practices using Angular for the frontend and a backend service for handling data, authentication, and user-specific content.
 
-```bash
-ng serve
-```
+---
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Features
 
-## Code scaffolding
+* User authentication (Sign Up / Login / Reset Password)
+* Browse recipes by country
+* Save favorite recipes
+* Dynamic content rendering based on user selection
+* Responsive and user-friendly interface
+* Client-server communication via HTTP requests
+* Modular and scalable architecture
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+---
 
-```bash
-ng generate component component-name
-```
+## Technologies Used
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+### Frontend
 
-```bash
-ng generate --help
-```
+* Angular
+* TypeScript
+* HTML
+* CSS
 
-## Building
+### Backend
 
-To build the project run:
+* Node.js
+* Express.js
 
-```bash
-ng build
-```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+## Functionality
 
-## Running unit tests
+* Users can register, log in, and reset their password
+* Authenticated users can browse recipes by country
+* Users can save their favorite recipes
+* The frontend communicates with the backend via HTTP requests
+* The backend handles authentication, data processing, and user-specific data storage
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
 
-```bash
-ng test
-```
+## Purpose
 
-## Running end-to-end tests
+This project was developed to practice full-stack web development, including authentication systems, user-specific data management, and frontend-backend integration.
 
-For end-to-end (e2e) testing, run:
+---
 
-```bash
-ng e2e
-```
+## Conclusion
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+The ByteMe Recipe Application demonstrates the development of a complete full-stack platform with authentication and personalized features, highlighting concepts such as modular architecture, client-server communication, and scalability.
 
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
