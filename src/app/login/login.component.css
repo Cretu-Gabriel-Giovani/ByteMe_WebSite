@@ -1,0 +1,107 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: url('/assets/bg-byte-login-orange.png') center center / cover no-repeat;
+  background-color: #ffe3c2; /* fallback */
+}
+
+.login-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.login-card {
+  background-color: #fffaf3;
+  padding: 50px 40px;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+  animation: fadeInSlide 0.6s ease-out;
+}
+
+.login-card h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  color: #2e2e2e;
+  font-weight: 700;
+}
+
+.form-group {
+  text-align: left;
+  margin-bottom: 25px;
+}
+
+.form-group label {
+  font-size: 14px;
+  color: #3c3c3c;
+  font-weight: 500;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 14px;
+  font-size: 15px;
+  border: 1px solid #f5c8a4;
+  border-radius: 10px;
+  background-color: #fffaf3;
+  transition: border-color 0.3s;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #ff795f;
+}
+
+.login-button {
+  width: 100%;
+  padding: 14px;
+  background-color: #ff725e;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.3s;
+}
+
+.login-button:hover {
+  background-color: #e8533d;
+}
+
+.forgot-password,
+.register-button-link {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.forgot-password a,
+.register-button-link {
+  color: #ff5e42;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.forgot-password a:hover,
+.register-button-link:hover {
+  text-decoration: underline;
+}
+
+@keyframes fadeInSlide {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

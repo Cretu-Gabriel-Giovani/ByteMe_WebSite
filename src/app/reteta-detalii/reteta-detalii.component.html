@@ -1,0 +1,9 @@
+<div class="reteta-detalii-container">
+  <h2>{{ reteta?.titlu }}</h2>
+  <img [src]="reteta?.imagineUrl" [alt]="reteta?.titlu" class="reteta-imagine" />
+
+  <div class="reteta-informatii">
+    <p><strong>Descriere:</strong> {{ reteta?.descriere }}</p>
+    <p><strong>Ingrediente:</strong> {{ reteta?.ingrediente }}</p>
+  </div>
+</div>

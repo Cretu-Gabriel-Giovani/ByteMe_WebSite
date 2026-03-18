@@ -1,0 +1,26 @@
+<!-- Afișează lista țărilor -->
+<div *ngIf="!taraSelectata">
+  <h2>Alege o Țară</h2>
+  <div class="tari-grid">
+    <div *ngFor="let tara of tari" class="tara-card" (click)="onSelectTara(tara.id)">
+      <img [src]="getSteagUrl(tara.nume)" alt="{{ tara.nume }}" width="100">
+      <h3>{{ tara.nume }}</h3>
+    </div>
+  </div>
+</div>
+
+<!-- Afișează rețetele din țara selectată -->
+<div *ngIf="taraSelectata" class="retete-section">
+  <button class="back-button" (click)="backToTari()">← Înapoi la Țări</button>
+  <h2 class="retete-titlu">Rețetele din această țară</h2>
+  <div class="retete-grid">
+    <div *ngFor="let reteta of retete" class="reteta-card">
+      <a [routerLink]="['/reteta', reteta.id]" style="text-decoration: none; color: inherit;">
+        <img [src]="reteta.imagineUrl" alt="{{ reteta.titlu }}" />
+        <h3>{{ reteta.titlu }}</h3>
+         
+      </a>
+      <button (click)="AdaugaInWishlist(reteta)">Adauga in wishlist</button>
+    </div>
+  </div>
+</div>

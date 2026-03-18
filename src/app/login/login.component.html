@@ -1,0 +1,47 @@
+<div class="login-wrapper" style="background: url('/assets/bg-burger-pizza.png') repeat; background-size: 300px; background-color: #fff3e6;">
+  <div class="login-card">
+
+
+    <h2>Autentificare</h2>
+
+    <form (ngSubmit)="onLogin()" #loginForm="ngForm">
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          [(ngModel)]="email"
+          required
+          placeholder="exemplu@email.com"
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="parola">Parolă</label>
+        <input
+          type="password"
+          id="parola"
+          name="parola"
+          [(ngModel)]="parola"
+          required
+          placeholder="••••••••"
+        />
+      </div>
+
+      <button type="submit" class="login-button">Login</button>
+
+      <p class="login-message" *ngIf="mesaj">{{ mesaj }}</p>
+    </form>
+
+    <p class="forgot-password">
+      <a href="#" (click)="goToResetPassword($event)">Ai uitat parola?</a>
+    </p>
+
+    <!-- Acesta este linkul către REGISTER -->
+    <p class="register-link">
+      Nu ai cont?
+      <a [routerLink]="['/register']" style="color: blue; cursor: pointer;">Înregistrează-te aici</a>
+    </p>
+  </div>
+</div>

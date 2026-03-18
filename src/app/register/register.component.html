@@ -1,0 +1,75 @@
+<div class="register-wrapper">
+  <div class="register-card">
+
+    <h2>Înregistrare</h2>
+
+    <form [formGroup]="registerForm" (ngSubmit)="onSubmit()">
+      <!-- NUME -->
+      <div class="form-group">
+        <label for="nume">Nume</label>
+        <input
+          type="text"
+          id="nume"
+          formControlName="nume"
+           [ngClass]="{ 'invalid-input': registerForm.get('nume')?.invalid && registerForm.get('nume')?.touched }"
+          placeholder="Ion Popescu"
+        />
+        <div class="error-message" *ngIf="registerForm.get('nume')?.invalid && registerForm.get('nume')?.touched">
+          Numele este obligatoriu (minim 6 caractere).
+        </div>
+      </div>
+
+      <!-- EMAIL -->
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input
+          type="email"
+          id="email"
+          formControlName="email"
+           [ngClass]="{ 'invalid-input': registerForm.get('email')?.invalid && registerForm.get('email')?.touched }"
+          placeholder="exemplu@email.com"
+        />
+        <div class="error-message" *ngIf="registerForm.get('email')?.invalid && registerForm.get('email')?.touched">
+          Adresa de email nu este validă.
+        </div>
+      </div>
+
+      <!-- PAROLĂ -->
+      <div class="form-group">
+        <label for="parola">Parolă</label>
+        <input
+          type="password"
+          id="parola"
+          formControlName="parola"
+           [ngClass]="{ 'invalid-input': registerForm.get('parola')?.invalid && registerForm.get('parola')?.touched }"
+          placeholder="••••••••"
+        />
+        <div class="error-message" *ngIf="registerForm.get('parola')?.invalid && registerForm.get('parola')?.touched">
+          <ng-container *ngIf="registerForm.get('parola')?.errors?.['required']">
+            Parola este obligatorie.
+          </ng-container>
+          <ng-container *ngIf="registerForm.get('parola')?.errors?.['minlength']">
+            Parola trebuie să aibă minim 6 caractere.
+          </ng-container>
+          <ng-container *ngIf="registerForm.get('parola')?.errors?.['pattern']">
+            Parola trebuie să conțină cel puțin o literă mare și un simbol.
+          </ng-container>
+        </div>
+      </div>
+
+      <!-- BUTON -->
+      <button type="submit" class="register-button" [disabled]="registerForm.invalid">
+        Înregistrează-te
+      </button>
+
+      <!-- MESAJ -->
+      <p class="register-message" *ngIf="mesaj">{{ mesaj }}</p>
+    </form>
+    <!-- MESAJ EROARE -->
+<p class="register-message error" *ngIf="error">{{ error }}</p>
+
+    <p class="login-link">
+      Ai deja un cont? <a routerLink="/login">Autentifică-te aici</a>
+    </p>
+  </div>
+</div>
